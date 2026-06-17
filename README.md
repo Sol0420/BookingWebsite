@@ -92,8 +92,8 @@ Kalu Cuts is a comprehensive booking management platform designed for service-ba
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/yourusername/kalu-cuts.git
-cd kalu-cuts
+https://github.com/Sol0420/BookingWebsite.git
+cd BookingWebsite
 ```
 
 2. **Install dependencies**
